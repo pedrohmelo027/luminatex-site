@@ -12,6 +12,13 @@ h1 { font-family: "Franklin Gothic Medium", Inter, sans-serif; font-weight: norm
 p, li { color: #d0d0d0; }
 a { color: #96e6f5; }
 footer { margin-top: 32px; font-size: 14px; color: #8a8a8a; }
+.download { margin: 28px 0 8px; display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.btn { display: inline-block; padding: 11px 22px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+.btn-primary { background: #fff; color: #191919; }
+.btn-primary:hover { background: #e1e1e1; }
+.btn-secondary { background: #2a2a2a; color: #fff; }
+.btn-secondary:hover { background: #363636; }
+.note { font-size: 14px; color: #8a8a8a; }
 </style>
 </head>
 <body>
@@ -24,7 +31,12 @@ footer { margin-top: 32px; font-size: 14px; color: #8a8a8a; }
 <li>Projetos guardados no seu computador e, se você quiser, sincronizados com o seu próprio Google Drive.</li>
 </ul>
 <p>O LuminaTeX não tem servidores: seus documentos ficam só no seu computador e no seu Google Drive.</p>
-<footer><a href="privacidade.html">Política de privacidade</a></footer>
+<div class="download">
+<a class="btn btn-primary" href="https://github.com/pedrohmelo027/luminatex/releases/latest/download/LuminaTeX-Setup.exe">Baixar para Windows</a>
+<a class="btn btn-secondary" href="https://github.com/pedrohmelo027/luminatex">Código no GitHub</a>
+</div>
+<p class="note">Windows 10/11 de 64 bits · o instalador já inclui o Tectonic. Se o Windows mostrar "O Windows protegeu o computador", clique em <em>Mais informações → Executar assim mesmo</em>. Para macOS e Linux, compile a partir do <a href="https://github.com/pedrohmelo027/luminatex">código-fonte</a>.</p>
+<footer><a href="https://github.com/pedrohmelo027/luminatex/releases">Todas as versões</a> · <a href="privacidade.html">Política de privacidade</a></footer>
 </main>
 </body>
 </html>
